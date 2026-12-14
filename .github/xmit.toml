@@ -1,0 +1,59 @@
+[[redirects]]
+from = "^/next/?$"
+to = "https://indigenousvalues.org/taking-on-the-doctrine-of-discovery-what-are-our-next-steps/"
+permanent = true
+
+[[redirects]]
+from = "^/cv/?$"
+to = "https://adamdjbrett.com/cv"
+permanent = true
+
+[[redirects]]
+from = "^/pew/?$"
+to = "https://www.pewresearch.org/quiz/u-s-religious-knowledge-quiz/"
+permanent = true
+
+[[redirects]]
+from = "^/ll/?$"
+to = "https://youtu.be/I3xEH8Vorcw?si=84goXTddQ64_Hn5s"
+permanent = true
+
+[[redirects]]
+from = "^/gfm/?$"
+to = "https://goodfaithmedia.org/432273-2/"
+permanent = true
+
+[[redirects]]
+from = "^/docd/?$"
+to = "https://goodfaithmedia.org/doctrine-of-christian-discovery/"
+permanent = true
+
+[[redirects]]
+from = "^/intro/?$"
+to = "https://canopyforum.org/2023/03/10/introduction-to-the-200-years-of-johnson-v-mintosh-law-religion-and-native-american-lands-series/"
+permanent = true
+
+[[redirects]]
+from = "^/however/?$"
+to = "https://canopyforum.org/2023/03/23/however-extravagant-the-pretensions-of-johnson-v-mintosh/"
+permanent = true
+
+[[redirects]]
+from = "^/10/?$"
+to = "https://goodfaithmedia.org/louisianas-ten-commandment-truthiness/"
+permanent = true
+
+[[redirects]]
+from = "^/4030/?$"
+to = "https://open.spotify.com/playlist/4JmEdZ43MSvqUoVF3CNndO?si=-aTdnyvYTlKo1r7vcCgrqg"
+permanent = true
+
+[[redirects]]
+from = "^/punk/?$"
+to = "https://open.spotify.com/playlist/3sEKRuEb7GUEs1n1TRfSd1?si=fe2RarKeR_6zg-tYK3Ld5Q&pi=u-ogh1vhQ2TTKu"
+permanent = true
+
+[[redirects]]
+from = "^/.*$"
+to = "https://adamdjbrett.com"
+permanent = true

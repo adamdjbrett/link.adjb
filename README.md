@@ -1,3 +1,5 @@
+[![Deploy to xmit](https://github.com/adamdjbrett/link.adjb/actions/workflows/xmit-deploy.yml/badge.svg?branch=main)](https://github.com/adamdjbrett/link.adjb/actions/workflows/xmit-deploy.yml)
+
 [![Netlify Status](https://api.netlify.com/api/v1/badges/7fdac296-3581-423c-9235-bb345eac0548/deploy-status)](https://app.netlify.com/sites/link-adjb/deploys)
 
 ## The problem
@@ -22,3 +24,5 @@ handles the redirecting for you.
 For more get inspired by watching [this video from Kent C. Dodds](https://rosell.io/kcd-video)
 Fork @kentcdodds [Netlify-shortener](https://github.com/kentcdodds/netlify-shortener)
 ![GitHub forks](https://img.shields.io/github/forks/kentcdodds/netlify-shortener?label=Fork&style=social)
+
+Thanks to [xmit.co](https://xmit.co) for hosting.
